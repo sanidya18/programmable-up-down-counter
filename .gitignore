@@ -1,0 +1,7 @@
+*.out
+*.vcd
+*.wlf
+*.log
+work/
+transcript
+.DS_Store
